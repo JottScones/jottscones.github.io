@@ -6,3 +6,5 @@
 @media(max-width:760px){.hero-art{height:auto}}
 
 .publication-item{padding:40px 0;border-bottom:1px solid var(--line)}.publication-item .eyebrow{margin-bottom:14px}.publication-item h3{max-width:750px;font-family:"DM Serif Display",Georgia,serif;font-size:clamp(24px,3vw,34px);font-weight:400;line-height:1.2;letter-spacing:-.02em;margin-bottom:14px}.publication-item p:not(.eyebrow),.scholar-note{font-size:14px;line-height:1.7;color:var(--muted)}.publication-item .text-link{display:inline-block;margin-top:10px}.scholar-note{margin:24px 0 0}.scholar-note a{text-underline-offset:4px}
+
+.site-notice{background:#d8ef76;color:#172723;text-align:center;padding:11px 20px;font-size:12px;font-weight:600;line-height:1.5}
