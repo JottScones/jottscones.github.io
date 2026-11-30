@@ -3,4 +3,10 @@ layout: home
 title: Home
 ---
 
-Welcome to my website. Edit this page in `index.md` to make it your own.
+Hey there! 
+
+I'm a first year DPhil in the Autonomous Intelligent Machine and Systems ([AIMS](https://aims.robots.ox.ac.uk/) CDT at the University of Oxford.
+
+
+
+
