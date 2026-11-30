@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ site.description | escape }}">
+  <title>{% if page.title != 'Home' %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body><div class="site-shell">
+  <header class="site-header"><a class="brand" href="{{ '/' | relative_url }}" aria-label="Scott Jones home"><span>✳</span> Scott Jones<b>.</b></a><nav aria-label="Main navigation"><a href="{{ '/' | relative_url }}" {% if page.title == 'Home' %}aria-current="page"{% endif %}>Home</a><a href="{{ '/publications/' | relative_url }}" {% if page.title == 'Publications' %}aria-current="page"{% endif %}>Publications</a><a href="{{ '/interests/' | relative_url }}" {% if page.title == 'Interests' %}aria-current="page"{% endif %}>Interests</a></nav></header>
+  <main>{{ content }}</main>
+  <footer><div><a class="brand" href="{{ '/' | relative_url }}"><span>✳</span> Scott Jones<b>.</b></a><p>Research, curiosity, and the bits in between.</p></div><div class="footer-links"><span>FIND ME ELSEWHERE</span>{% if site.github_url and site.github_url != '' %}<a href="{{ site.github_url | escape }}">GitHub ↗</a>{% endif %}{% if site.linkedin_url and site.linkedin_url != '' %}<a href="{{ site.linkedin_url | escape }}">LinkedIn ↗</a>{% endif %}{% if site.scholar_url and site.scholar_url != '' %}<a href="{{ site.scholar_url | escape }}">Google Scholar ↗</a>{% endif %}</div><div class="footer-bottom"><span>© {{ 'now' | date: '%Y' }} Scott Jones</span><span>MADE WITH CURIOSITY ✳</span></div></footer>
+</div></body></html>

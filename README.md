@@ -1,7 +1,5 @@
-# JottScones website
+# Scott Jones website
 
-This site uses Jekyll and the Minima theme. Edit `index.md` for the home page and `about.md` for the about page. Add more Markdown files with front matter to create pages; change the site title and description in `_config.yml`.
+This site uses Jekyll with a custom layout. Edit `index.md` for the home page, `publications.md` for research, and `about.md` for the interests page. Add your LinkedIn and Google Scholar URLs in `_config.yml` to show them in the footer. The layout is in `_layouts/default.html` and styling is in `assets/css/style.css`.
 
-To publish on GitHub Pages, push these files to GitHub, then select **Settings → Pages → Deploy from a branch**, choose `main` and `/ (root)`, and save. The site should appear at https://jottscones.github.io/ once GitHub finishes building it.
-
-For a blog, add Markdown files in `_posts` named `YYYY-MM-DD-title.md`, with front matter specifying `layout: post` and a title.
+GitHub Pages can publish the site from the `main` branch and `/ (root)` under **Settings → Pages**. Once built, it is available at https://jottscones.github.io/.
