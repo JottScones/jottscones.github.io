@@ -5,4 +5,19 @@ permalink: /publications/
 ---
 
 <section class="page-heading"><p class="eyebrow">Research &amp; writing</p><h1>Ideas worth<br><em>sharing.</em></h1><p class="intro">A home for my publications, projects, and other research as they come together.</p></section>
-<section class="publications"><div class="section-heading"><div><p class="eyebrow">The work</p><h2>Publications</h2></div><span class="card-label">RESEARCH &amp; WRITING / 01</span></div><div class="empty"><span aria-hidden="true">✳</span><div><h3>More to come.</h3><p>Publications will appear here as they’re available.</p></div></div></section>
+<section class="publications">
+  <div class="section-heading"><div><p class="eyebrow">The work</p><h2>Publications</h2></div><span class="card-label">RESEARCH &amp; WRITING</span></div>
+  <article class="publication-item">
+    <p class="eyebrow">2026 · Computer Graphics Forum</p>
+    <h3>Meta-Storyboard Using Feature-Action Patterns: Concept, Techniques, and Case Studies</h3>
+    <p>Saiful Khan, <strong>Scott Jones</strong>, Benjamin Bach, Jaehoon Cha, Min Chen, Julie Meikle, Jonathan C. Roberts, Jeyan Thiyagalingam, Jo Wood, Panagiotis D. Ritsos</p>
+    <a class="text-link" href="https://doi.org/10.1111/cgf.70652">Read the paper ↗</a>
+  </article>
+  <article class="publication-item">
+    <p class="eyebrow">2025 · arXiv preprint</p>
+    <h3>Pre-trained Visual Representations Generalize Where it Matters in Model-Based Reinforcement Learning</h3>
+    <p><strong>Scott Jones</strong>, Liyou Zhou, Sebastian W. Pattinson</p>
+    <a class="text-link" href="https://arxiv.org/abs/2509.12531">Read the paper ↗</a>
+  </article>
+  <p class="scholar-note">For the full list, visit <a href="{{ site.scholar_url | escape }}">Google Scholar ↗</a>.</p>
+</section>

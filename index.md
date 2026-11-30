@@ -12,4 +12,4 @@ title: Home
   </div>
   <div class="hero-art"><img class="profile-photo" src="{{ '/assets/images/scott-jones.jpeg' | relative_url }}" alt="Scott in a snowy mountain landscape"></div>
 </section>
-<section class="home-bottom"><div><p class="eyebrow">A little introduction</p><h2>Research, ideas,<br>and everything in between.</h2></div><div><p>This is a space for my research and the things I’m curious about along the way.</p><a class="text-link" href="{{ '/publications/' | relative_url }}">See publications →</a></div></section>
+<section class="home-bottom"><div><p class="eyebrow">A little introduction</p><h2>Research Interests</h2></div><div><p>I am broadly interested in World Models for Robotics. I am specifically interested in self-supervision in world models and latent action modelling. This touches on topics in representation learning, reinforcement learning and computer vision.</p><a class="text-link" href="{{ '/publications/' | relative_url }}">See publications →</a></div></section>
