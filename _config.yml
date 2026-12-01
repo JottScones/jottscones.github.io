@@ -1,6 +1,8 @@
 title: Scott Jones
 description: DPhil researcher at the University of Oxford
 theme: minima
+exclude:
+  - about.md
 github_url: https://github.com/JottScones
 # Add your profile URLs below to show them on the site.
 linkedin_url: https://www.linkedin.com/in/scottwj

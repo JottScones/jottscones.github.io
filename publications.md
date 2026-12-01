@@ -4,9 +4,9 @@ title: Publications
 permalink: /publications/
 ---
 
-<section class="page-heading"><p class="eyebrow">Research &amp; writing</p><h1>Ideas worth<br><em>sharing.</em></h1><p class="intro">A home for my publications, projects, and other research as they come together.</p></section>
+<section class="page-heading"><p class="eyebrow">Research &amp; writing</p><h1>Publications</h1><p class="intro">A collection of my research publications.</p></section>
 <section class="publications">
-  <div class="section-heading"><div><p class="eyebrow">The work</p><h2>Publications</h2></div><span class="card-label">RESEARCH &amp; WRITING</span></div>
+  <div class="section-heading"><div><h2>Research papers</h2><p class="scholar-note">For the full list, visit <a href="{{ site.scholar_url | escape }}">Google Scholar ↗</a>.</p></div><span class="card-label">RESEARCH &amp; WRITING</span></div>
   <article class="publication-item">
     <p class="eyebrow">2026 · Computer Graphics Forum</p>
     <h3>Meta-Storyboard Using Feature-Action Patterns: Concept, Techniques, and Case Studies</h3>
@@ -19,5 +19,4 @@ permalink: /publications/
     <p><strong>Scott Jones</strong>, Liyou Zhou, Sebastian W. Pattinson</p>
     <a class="text-link" href="https://arxiv.org/abs/2509.12531">Read the paper ↗</a>
   </article>
-  <p class="scholar-note">For the full list, visit <a href="{{ site.scholar_url | escape }}">Google Scholar ↗</a>.</p>
 </section>
